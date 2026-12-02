@@ -1,4 +1,6 @@
 handoff/
+cli/
+integrations/
 dist/
 node_modules/
 
